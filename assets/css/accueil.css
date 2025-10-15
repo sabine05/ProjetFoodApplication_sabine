@@ -1,0 +1,33 @@
+body{
+    background-color: #6ceb9d;
+    text-align: center;
+    padding-top: 100px;
+}
+.btn-container {
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 18px;
+    color: white;
+    background-color: #007BFF;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    }
+
+.btn:hover {
+    background-color: #0056b3;
+    }
+
+.highlight {
+    background-color: #227e23;
+    color: #e9f1f0;            
+    padding: 5px 10px;         
+    border-radius: 5px;
+    font-weight: bold;
+}

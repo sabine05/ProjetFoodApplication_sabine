@@ -1,0 +1,1 @@
+SELECT * FROM menu m LEFT JOIN menu_plat c ON m.ID_menu = c.ID_menu RIGHT JOIN plat p ON c.ID_plat = p.ID_plat;

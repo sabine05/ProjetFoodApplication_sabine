@@ -1,0 +1,46 @@
+.stylenavbarre{
+background-color:#5bb4c0;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:white;
+}
+.titre_navbarre{
+  
+font-size:20px; 
+font-weight:bold;  
+}
+
+.liens_navbarre{
+
+    margin: 0px 21px 7px 0px;
+    color:white; 
+    text-decoration:none;
+}
+
+#btn_deconnexion{
+    background-color:red; 
+    padding:8px 12px; 
+    border-radius:5px; 
+    color:white; 
+    text-decoration:none;
+}
+
+#btn_accueil{
+    background-color: green;
+    padding: 8px 12px;
+    margin-right: 38px;
+    border-radius: 5px;
+    color:white;
+    text-decoration: none;
+}
+
+#btn_retour{
+    background-color: blueviolet;
+    padding:  8px 12px;
+    margin-right: 50px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+}

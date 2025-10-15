@@ -1,0 +1,26 @@
+.boutonDuSite,
+.boutonDesCommandes{
+    display: flex;
+    gap: 2rem;
+    flex-direction: column;
+    list-style: none;
+    margin: 4rem 0rem 3rem 3rem;
+}
+.boutonDuSite li a {
+    padding: 10px 40px; 
+    background-color: red; 
+    color: white; 
+    text-decoration: none; 
+    border-radius: 5px;
+}
+
+.boutonDesCommandes li a{
+    border: 2px solid black; 
+    padding: 10px 20px; 
+    background-color: blue; 
+    color: white;
+    text-decoration: none; 
+    border-radius: 5px;
+
+}
+
